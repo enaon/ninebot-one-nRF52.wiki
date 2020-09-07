@@ -13,8 +13,8 @@ Enables/disables Nordic's Bluetooth Serial service, used by the Web Ide of espru
 Enable for developing, else keep disabled as it gives unauthorized access to the operating system. 
 
 ##### HID
-Enables/Disables Music controls over Bluetooth service.
-This switch depends on 'hid" face, it also should be uploaded if controling the volume/changing songs on the phone from the watch functionality is needed.
+Music Controlls button & Enable/Disable Music controls over Bluetooth service switch.
+Depends on 'hid" face, it also should be uploaded if controling the volume/changing songs on the phone from the watch functionality is needed.
 Long press acts as a switch: enables/disables the service, single tap acts as a button: loads Controls(hid) face. 
 ##### CALC 
 Button for quick access to a simple Calculator (calc). This switch depends on 'calc" face.
