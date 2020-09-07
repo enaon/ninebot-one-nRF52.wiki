@@ -5,7 +5,7 @@ Using a swipe up from bottom down from any other face will get you to settings f
 Buttons:
 
 ##### ATC
-Enables/Disables support for D6 Notifier android playstore app made by ATC1441.
+Enables/Disables support for "D6 Notification" android playstore app made by ATC1441.
 This switch depends on "page" face, it also should be uploaded if notifications/agenta functionality is needed.
 
 ##### CLI 
