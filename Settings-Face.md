@@ -24,7 +24,7 @@ Button for quick access to a simple Calculator (calc). This switch depends on 'c
 Enables/disables "wake on wrist turn". If enabled the screen will wake on wrist turn.
 
 ##### TOR
-Enable/disables a simple Torch (turns screen white on full brightness).
+Enables/disables a simple Torch (turns screen white on full brightness).
 
 ##### INF
   
