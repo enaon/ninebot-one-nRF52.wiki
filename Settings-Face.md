@@ -16,4 +16,20 @@ Enable for developing, else keep disabled as it gives unauthorized access to the
 Enables/Disables Music controls over Bluetooth service.
 This switch depends on 'hid" face, it also should be uploaded if controling the volume/changing songs on the phone from the watch functionality is needed.
 
-CALC 
+##### CALC 
+Button for quick access to a simple Calculator (calc). This switch depends on 'calc" face.
+
+##### ACC
+Enables/disables "wake on wrist turn". If enabled the screen will wake on wrist turn.
+
+##### TOR
+Enable/disables a simple Torch (turns screen white on full brightness).
+
+##### INF
+  
+Provides an info page, including Restart and Shutdown(todo) buttons. Long press on the buttons to restart or shutdown the watch. 
+
+##### BRI
+
+Displays/sets the watch brigtness in 7 steps. Change value by swiping up-down and/or pressing at the top bottom of the button area.
+tip: Selected/Full brightness can be toggled from any face by swiping Up from bottom left corner.
